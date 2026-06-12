@@ -1,0 +1,321 @@
+text,intent
+Schedule a meeting with Priya on Monday at 5 PM,create_meeting
+Notify me about bug fixing tomorrow,create_reminder
+Add a task called bug fixing,create_task
+Compose professional email to John,draft_email
+List all events this week,query_schedule
+Remove all events for Friday,cancel_event
+Good morning,greeting
+banana rocket cloud,fallback
+Arrange a discussion with Priya in Mumbai,create_meeting
+Notify me about Sprint 5 documentation tomorrow,create_reminder
+Create high priority task for model training,create_task
+Draft an email to Priya about API testing,draft_email
+List all events this week,query_schedule
+Cancel meeting with Rahul,cancel_event
+Good morning,greeting
+Potato internet machine,fallback
+Book a meeting with Priya tomorrow at 3 PM,create_meeting
+Remind me to bug fixing on Monday,create_reminder
+Add a task called API testing,create_task
+Write a mail regarding model training,draft_email
+Show my schedule for tomorrow,query_schedule
+Cancel meeting with Priya,cancel_event
+Hello assistant,greeting
+asdfgh random text,fallback
+Book a meeting with Sneha tomorrow at 5 PM,create_meeting
+Notify me about model training tomorrow,create_reminder
+Create high priority task for model training,create_task
+Compose professional email to Arjun,draft_email
+List all events this week,query_schedule
+Remove all events for Friday,cancel_event
+Hi,greeting
+banana rocket cloud,fallback
+Schedule a meeting with Arjun on Monday at 7 PM,create_meeting
+Remind me to bug fixing on Monday,create_reminder
+Add a task called bug fixing,create_task
+Write a mail regarding bug fixing,draft_email
+List all events this week,query_schedule
+Delete reminder for model training,cancel_event
+Hey there,greeting
+Can birds drive cars,fallback
+Book a meeting with Priya tomorrow at 7 PM,create_meeting
+Remind me to API testing on Friday,create_reminder
+Add a task called model training,create_task
+Draft an email to Rahul about Sprint 5 documentation,draft_email
+Show my schedule for tomorrow,query_schedule
+Delete reminder for Sprint 5 documentation,cancel_event
+Hey there,greeting
+Can birds drive cars,fallback
+Schedule a meeting with Sneha on tomorrow at 10 AM,create_meeting
+Set reminder for Sprint 5 documentation at 3 PM,create_reminder
+Create high priority task for model training,create_task
+Compose professional email to Sneha,draft_email
+List all events this week,query_schedule
+Remove all events for Friday,cancel_event
+Hey there,greeting
+Potato internet machine,fallback
+Book a meeting with Priya tomorrow at 10 AM,create_meeting
+Remind me to model training on Friday,create_reminder
+Add a task called bug fixing,create_task
+Compose professional email to Arjun,draft_email
+List all events this week,query_schedule
+Cancel meeting with Priya,cancel_event
+Hi,greeting
+Can birds drive cars,fallback
+Book a meeting with Priya tomorrow at 7 PM,create_meeting
+Remind me to model training on tomorrow,create_reminder
+Add a task called bug fixing,create_task
+Draft an email to Priya about Sprint 5 documentation,draft_email
+Show my schedule for tomorrow,query_schedule
+Cancel meeting with John,cancel_event
+Good morning,greeting
+Can birds drive cars,fallback
+Arrange a discussion with Sneha in Mumbai,create_meeting
+Notify me about model training tomorrow,create_reminder
+Create high priority task for API testing,create_task
+Write a mail regarding API testing,draft_email
+List all events this week,query_schedule
+Remove all events for Friday,cancel_event
+Hi,greeting
+Potato internet machine,fallback
+Book a meeting with John tomorrow at 7 PM,create_meeting
+Set reminder for model training at 7 PM,create_reminder
+Create high priority task for model training,create_task
+Compose professional email to Sneha,draft_email
+What meetings do I have today,query_schedule
+Cancel meeting with Rahul,cancel_event
+Hi,greeting
+asdfgh random text,fallback
+Book a meeting with John tomorrow at 5 PM,create_meeting
+Notify me about bug fixing tomorrow,create_reminder
+Add a task called Sprint 5 documentation,create_task
+Draft an email to Rahul about Sprint 5 documentation,draft_email
+List all events this week,query_schedule
+Delete reminder for Sprint 5 documentation,cancel_event
+Hey there,greeting
+asdfgh random text,fallback
+Arrange a discussion with John in Bangalore,create_meeting
+Remind me to model training on Monday,create_reminder
+Add a task called model training,create_task
+Write a mail regarding bug fixing,draft_email
+What meetings do I have today,query_schedule
+Cancel meeting with Arjun,cancel_event
+Good morning,greeting
+banana rocket cloud,fallback
+Arrange a discussion with John in Chennai,create_meeting
+Remind me to model training on Friday,create_reminder
+Create task for model training,create_task
+Draft an email to Sneha about Sprint 5 documentation,draft_email
+What meetings do I have today,query_schedule
+Remove all events for Friday,cancel_event
+Good morning,greeting
+Can birds drive cars,fallback
+Book a meeting with Priya tomorrow at 7 PM,create_meeting
+Remind me to bug fixing on Friday,create_reminder
+Add a task called API testing,create_task
+Compose professional email to Priya,draft_email
+Show my schedule for tomorrow,query_schedule
+Delete reminder for model training,cancel_event
+Hello assistant,greeting
+Can birds drive cars,fallback
+Book a meeting with Sneha tomorrow at 5 PM,create_meeting
+Set reminder for Sprint 5 documentation at 5 PM,create_reminder
+Create high priority task for model training,create_task
+Write a mail regarding API testing,draft_email
+List all events this week,query_schedule
+Delete reminder for API testing,cancel_event
+Hey there,greeting
+banana rocket cloud,fallback
+Book a meeting with Priya tomorrow at 7 PM,create_meeting
+Remind me to model training on tomorrow,create_reminder
+Add a task called Sprint 5 documentation,create_task
+Draft an email to Priya about bug fixing,draft_email
+What meetings do I have today,query_schedule
+Remove all events for Friday,cancel_event
+Hi,greeting
+Potato internet machine,fallback
+Arrange a discussion with John in Bangalore,create_meeting
+Notify me about API testing tomorrow,create_reminder
+Create task for bug fixing,create_task
+Write a mail regarding Sprint 5 documentation,draft_email
+Show my schedule for tomorrow,query_schedule
+Delete reminder for model training,cancel_event
+Hello assistant,greeting
+banana rocket cloud,fallback
+Book a meeting with Rahul tomorrow at 10 AM,create_meeting
+Notify me about API testing tomorrow,create_reminder
+Create task for Sprint 5 documentation,create_task
+Draft an email to John about Sprint 5 documentation,draft_email
+What meetings do I have today,query_schedule
+Remove all events for Friday,cancel_event
+Hi,greeting
+banana rocket cloud,fallback
+Schedule a meeting with John on Monday at 5 PM,create_meeting
+Remind me to bug fixing on Monday,create_reminder
+Create task for model training,create_task
+Compose professional email to John,draft_email
+Show my schedule for tomorrow,query_schedule
+Delete reminder for API testing,cancel_event
+Hey there,greeting
+banana rocket cloud,fallback
+Arrange a discussion with Priya in Chennai,create_meeting
+Remind me to Sprint 5 documentation on Monday,create_reminder
+Add a task called API testing,create_task
+Draft an email to Sneha about bug fixing,draft_email
+Show my schedule for tomorrow,query_schedule
+Cancel meeting with John,cancel_event
+Good morning,greeting
+Can birds drive cars,fallback
+Book a meeting with Priya tomorrow at 3 PM,create_meeting
+Set reminder for model training at 7 PM,create_reminder
+Create task for bug fixing,create_task
+Compose professional email to Rahul,draft_email
+Show my schedule for tomorrow,query_schedule
+Remove all events for Friday,cancel_event
+Hello assistant,greeting
+banana rocket cloud,fallback
+Arrange a discussion with Rahul in Bangalore,create_meeting
+Remind me to Sprint 5 documentation on Friday,create_reminder
+Add a task called Sprint 5 documentation,create_task
+Draft an email to John about model training,draft_email
+List all events this week,query_schedule
+Remove all events for Friday,cancel_event
+Good morning,greeting
+asdfgh random text,fallback
+Book a meeting with Sneha tomorrow at 10 AM,create_meeting
+Set reminder for model training at 3 PM,create_reminder
+Add a task called model training,create_task
+Compose professional email to Arjun,draft_email
+List all events this week,query_schedule
+Delete reminder for Sprint 5 documentation,cancel_event
+Hello assistant,greeting
+Potato internet machine,fallback
+Arrange a discussion with Arjun in Mumbai,create_meeting
+Remind me to API testing on tomorrow,create_reminder
+Create high priority task for Sprint 5 documentation,create_task
+Write a mail regarding bug fixing,draft_email
+Show my schedule for tomorrow,query_schedule
+Delete reminder for bug fixing,cancel_event
+Hi,greeting
+banana rocket cloud,fallback
+Schedule a meeting with Arjun on Monday at 5 PM,create_meeting
+Remind me to API testing on Monday,create_reminder
+Create high priority task for API testing,create_task
+Draft an email to Priya about API testing,draft_email
+Show my schedule for tomorrow,query_schedule
+Delete reminder for bug fixing,cancel_event
+Good morning,greeting
+Can birds drive cars,fallback
+Book a meeting with John tomorrow at 5 PM,create_meeting
+Remind me to Sprint 5 documentation on Monday,create_reminder
+Add a task called API testing,create_task
+Write a mail regarding Sprint 5 documentation,draft_email
+What meetings do I have today,query_schedule
+Cancel meeting with John,cancel_event
+Good morning,greeting
+banana rocket cloud,fallback
+Schedule a meeting with John on Monday at 5 PM,create_meeting
+Set reminder for model training at 5 PM,create_reminder
+Create high priority task for Sprint 5 documentation,create_task
+Compose professional email to Priya,draft_email
+What meetings do I have today,query_schedule
+Remove all events for Friday,cancel_event
+Hey there,greeting
+asdfgh random text,fallback
+Book a meeting with Sneha tomorrow at 7 PM,create_meeting
+Notify me about API testing tomorrow,create_reminder
+Create high priority task for bug fixing,create_task
+Write a mail regarding bug fixing,draft_email
+List all events this week,query_schedule
+Cancel meeting with John,cancel_event
+Good morning,greeting
+banana rocket cloud,fallback
+Book a meeting with John tomorrow at 7 PM,create_meeting
+Notify me about API testing tomorrow,create_reminder
+Create high priority task for Sprint 5 documentation,create_task
+Write a mail regarding Sprint 5 documentation,draft_email
+List all events this week,query_schedule
+Remove all events for Friday,cancel_event
+Hello assistant,greeting
+Can birds drive cars,fallback
+Book a meeting with Arjun tomorrow at 3 PM,create_meeting
+Notify me about model training tomorrow,create_reminder
+Create task for API testing,create_task
+Draft an email to Rahul about API testing,draft_email
+Show my schedule for tomorrow,query_schedule
+Delete reminder for bug fixing,cancel_event
+Hi,greeting
+Can birds drive cars,fallback
+Arrange a discussion with John in Bangalore,create_meeting
+Set reminder for bug fixing at 3 PM,create_reminder
+Create task for bug fixing,create_task
+Compose professional email to Rahul,draft_email
+Show my schedule for tomorrow,query_schedule
+Remove all events for Friday,cancel_event
+Hey there,greeting
+Can birds drive cars,fallback
+Arrange a discussion with Sneha in Bangalore,create_meeting
+Set reminder for bug fixing at 10 AM,create_reminder
+Create task for model training,create_task
+Compose professional email to Arjun,draft_email
+Show my schedule for tomorrow,query_schedule
+Cancel meeting with John,cancel_event
+Hey there,greeting
+asdfgh random text,fallback
+Schedule a meeting with John on tomorrow at 10 AM,create_meeting
+Notify me about API testing tomorrow,create_reminder
+Create task for API testing,create_task
+Write a mail regarding Sprint 5 documentation,draft_email
+What meetings do I have today,query_schedule
+Remove all events for Friday,cancel_event
+Hi,greeting
+Potato internet machine,fallback
+Arrange a discussion with John in Mumbai,create_meeting
+Remind me to model training on Friday,create_reminder
+Add a task called Sprint 5 documentation,create_task
+Compose professional email to Rahul,draft_email
+Show my schedule for tomorrow,query_schedule
+Remove all events for Friday,cancel_event
+Hey there,greeting
+Potato internet machine,fallback
+Arrange a discussion with Sneha in Chennai,create_meeting
+Remind me to bug fixing on tomorrow,create_reminder
+Add a task called Sprint 5 documentation,create_task
+Draft an email to Rahul about model training,draft_email
+What meetings do I have today,query_schedule
+Delete reminder for bug fixing,cancel_event
+Hello assistant,greeting
+asdfgh random text,fallback
+Schedule a meeting with Sneha on Friday at 5 PM,create_meeting
+Notify me about Sprint 5 documentation tomorrow,create_reminder
+Create high priority task for bug fixing,create_task
+Draft an email to Sneha about model training,draft_email
+List all events this week,query_schedule
+Cancel meeting with John,cancel_event
+Hello assistant,greeting
+banana rocket cloud,fallback
+Arrange a discussion with Rahul in Bangalore,create_meeting
+Notify me about API testing tomorrow,create_reminder
+Add a task called Sprint 5 documentation,create_task
+Draft an email to Arjun about Sprint 5 documentation,draft_email
+What meetings do I have today,query_schedule
+Remove all events for Friday,cancel_event
+Hi,greeting
+Can birds drive cars,fallback
+Book a meeting with Arjun tomorrow at 7 PM,create_meeting
+Notify me about bug fixing tomorrow,create_reminder
+Create high priority task for Sprint 5 documentation,create_task
+Write a mail regarding model training,draft_email
+What meetings do I have today,query_schedule
+Delete reminder for bug fixing,cancel_event
+Good morning,greeting
+Can birds drive cars,fallback
+Arrange a discussion with Arjun in Mumbai,create_meeting
+Remind me to API testing on Monday,create_reminder
+Create task for API testing,create_task
+Compose professional email to Priya,draft_email
+Show my schedule for tomorrow,query_schedule
+Remove all events for Friday,cancel_event
+Hello assistant,greeting
+Potato internet machine,fallback

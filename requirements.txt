@@ -1,0 +1,13 @@
+streamlit
+pandas
+scikit-learn
+spacy
+requests
+joblib
+transformers
+fastapi
+uvicorn
+pydantic
+torch
+datasets
+evaluate
